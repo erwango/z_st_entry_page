@@ -39,12 +39,11 @@ For a custom STM32 board, follow the upstream [Board Porting Guide](https://docs
 
 ### Zephyr release support
 
-The chart zooms in on January 2026 to January 2030, showing currently supported Zephyr
-releases, the ongoing v4.6 development and stabilization cycle, and the upcoming v4.6 LTS
-support period. The v3.7 bar starts at the left edge of this view, and the v4.6 bar is
-clipped at the right edge; labels show their actual support dates.
-Dates and support periods follow the [Zephyr Release Management](https://github.com/zephyrproject-rtos/zephyr/wiki/Release-Management) page (checked December 2026).
-On GitHub, open the diagram to access its pan and zoom controls.
+Zephyr releases happen twice a year, in April and October. Releases are maintained for one year
+and receive functional and security fixes.
+LTS (Long-Term Support) releases happen every 2.5 years and are maintained for five years.
+They receive security fixes throughout, and functional fixes during the first two years.
+New features and hardware can only be added during the development cycle.
 
 ```mermaid
 gantt
@@ -71,6 +70,12 @@ Branches: [main](https://github.com/zephyrproject-rtos/zephyr/tree/main) carries
 The supported release branches are [v4.5-branch](https://github.com/zephyrproject-rtos/zephyr/tree/v4.5-branch), [v4.4-branch](https://github.com/zephyrproject-rtos/zephyr/tree/v4.4-branch), and [v3.7-branch](https://github.com/zephyrproject-rtos/zephyr/tree/v3.7-branch).
 Zephyr creates release branches after each stable release, so `v4.6-branch` will be created after v4.6 is released.
 
+#### STM32 Support
+
+ST teams are committed to supporting the STM32 codebase in Zephyr.
+The STM32 community can get support through the usual Zephyr channels (Discord and GitHub issues).
+STM32 customers can get dedicated support through OLS, as usual.
+
 ### Useful references
 
 - [STM32 Zephyr hardware coverage](https://erwango.github.io/zephyr_stm32_hw_support/)
@@ -79,6 +84,7 @@ Zephyr creates release branches after each stable release, so `v4.6-branch` will
 - [Kconfig configuration](https://docs.zephyrproject.org/latest/build/kconfig/index.html)
 - [Zephyr samples](https://docs.zephyrproject.org/latest/samples/index.html)
 - [Zephyr device drivers](https://docs.zephyrproject.org/latest/hardware/peripherals/index.html)
+- [Zephyr CRA Policy](https://docs.zephyrproject.org/latest/security/standards/cyber-resilience-act.html)
 
 ## STM32 Hotspot Zephyr resources
 

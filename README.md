@@ -39,10 +39,8 @@ For a custom STM32 board, follow the upstream [Board Porting Guide](https://docs
 
 ### Zephyr release support
 
-Zephyr releases happen twice a year, in April and October. Releases are maintained for one year
-and receive functional and security fixes.
-LTS (Long-Term Support) releases happen every 2.5 years and are maintained for five years.
-They receive security fixes throughout, and functional fixes during the first two years.
+Zephyr releases happen twice a year, in April and October. Releases are maintained for one year and receive functional and security fixes.<br>
+LTS (Long-Term Support) releases happen every 2.5 years and are maintained for five years. They receive security fixes throughout, and functional fixes during the first two years.<br>
 New features and hardware can only be added during the development cycle.
 
 ```mermaid
@@ -66,14 +64,14 @@ gantt
     v3.7 LTS (since Jul 2024; ends Jul 2029) : v37, 2026-01-01, 2029-07-31
 ```
 
-Branches: [main](https://github.com/zephyrproject-rtos/zephyr/tree/main) carries the current v4.6 development cycle.
-The supported release branches are [v4.5-branch](https://github.com/zephyrproject-rtos/zephyr/tree/v4.5-branch), [v4.4-branch](https://github.com/zephyrproject-rtos/zephyr/tree/v4.4-branch), and [v3.7-branch](https://github.com/zephyrproject-rtos/zephyr/tree/v3.7-branch).
+Branches: [main](https://github.com/zephyrproject-rtos/zephyr/tree/main) carries the current v4.6 development cycle.<br>
+The supported release branches are [v4.5-branch](https://github.com/zephyrproject-rtos/zephyr/tree/v4.5-branch), [v4.4-branch](https://github.com/zephyrproject-rtos/zephyr/tree/v4.4-branch), and [v3.7-branch](https://github.com/zephyrproject-rtos/zephyr/tree/v3.7-branch).<br>
 Zephyr creates release branches after each stable release, so `v4.6-branch` will be created after v4.6 is released.
 
 #### STM32 Support
 
-ST teams are committed to supporting the STM32 codebase in Zephyr.
-The STM32 community can get support through the usual Zephyr channels (Discord and GitHub issues).
+ST teams are committed to supporting the STM32 codebase in Zephyr.<br>
+The STM32 community can get support through the usual Zephyr channels (Discord and GitHub issues).<br>
 STM32 customers can get dedicated support through OLS, as usual.
 
 ### Useful references
